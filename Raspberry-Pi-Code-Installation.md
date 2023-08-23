@@ -12,6 +12,8 @@ You will end up with a directory named `rpi-smart-still` in the current director
 
 `./install.sh`
 
-Follow all of the prompts that you are presented with. The very end of the installation script will instruct you to make a couple changes in `raspi-config` and to copy & paste the cron job on your screen into the cron editor. Reboot your Raspberry Pi and you're off to the races. You can then pull up the web UI from another computer, tablet, or cell phone on the same WiFi network with `http://ip-address-of-your-pi`
+Follow all of the prompts that you are presented with. The very end of the installation script will instruct you to make a couple changes in `raspi-config` and to copy & paste the cron job on your screen into the cron editor.
+
+Reboot your Raspberry Pi and you're off to the races. You can then pull up the web UI from another computer, tablet, or cell phone on the same WiFi network with `http://ip-address-of-your-pi`
 
 You can then safely delete the `rpi-smart-still` directory since it won't be needed again on the Raspberry Pi itself.
