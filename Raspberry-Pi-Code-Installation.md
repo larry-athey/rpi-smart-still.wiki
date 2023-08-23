@@ -2,4 +2,8 @@ Unless things have changed recently, Raspbian OS doesn't have the git program pr
 
 `sudo apt install -y git`
 
-You can test it by simply running `git` with no command line parameters.
+You can test it by simply running `git` with no command line parameters. If it works, you can simply run the following command to clone the code to a temporary local copy on your Raspberry Pi.
+
+`git clone https://github.com/larry-athey/rpi-smart-still`
+
+You will end up with a directory named `rpi-smart-still` in the current directory.
