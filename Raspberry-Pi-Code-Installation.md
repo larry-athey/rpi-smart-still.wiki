@@ -8,5 +8,5 @@ You can test it by simply running `git` with no command line parameters. If it w
 
 You will end up with a directory named `rpi-smart-still` in the current directory. Then execute the following commands to install the system.
 
-`cd rpi-smart-still/Undercarriage/`<br>
-`./install.sh`
+`cd rpi-smart-still/Undercarriage/
+./install.sh`
