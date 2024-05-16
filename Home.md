@@ -1,6 +1,6 @@
 ## Welcome to the RPi Smart Still wiki!
 
-**NOTE:** _The Raspberry Pi Hat is still in the testing phases and the Gerber file will be made available at that time._
+**NOTE:** _The Raspberry Pi Hat is still in the testing phases and the Gerber file will be made available soon._
 
 In order to utilize the code in this repository, you will first need to know how to install Raspbian OS on a micro SD card for a Raspberry Pi computer. If you are using a Model 3B or earlier, you **MUST** use a 32 bit version of Raspbian. A 64 bit version won't gain you anything here unless you have a Model 4 with more than 4GB of RAM. Nothing in the code here uses huge integers where a 64 bit OS would be warranted.
 
