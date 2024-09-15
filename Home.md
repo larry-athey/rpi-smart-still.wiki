@@ -2,7 +2,7 @@
 
 In order to utilize the code in this repository, you will first need to know how to install Raspbian OS on a micro SD card for a Raspberry Pi computer. If you are using a Model 3B or earlier, you **MUST** use a 32 bit version of Raspbian. A 64 bit version won't gain you anything here unless you have a Model 4 (or later) with more than 4GB of RAM. Nothing in the code here uses huge integers where a 64 bit OS would be warranted.
 
-A "lite" OS version is preferred since this system uses its own built-in web server and web based user interface. I can't see any real problem with using a desktop version, but it's really not necessary unless you want to build a system with its own touch-screen display. Personally, I just use an old iPad Air stuck to the wall next to it that connects to this system's web server over WiFi.
+A "lite" OS version is preferred since this system uses its own built-in web server and web based user interface. If you want to build a system with a built-in display, I would recommend a Model 4 or greater. A Model 3B will work, but it will have laggy performance. You will want at least a 1024x600 screen in this case. Personally, I just use an old iPad Air stuck to the wall next to it that connects to this system's web server over WiFi.
 
 You must be using a raw unaltered Raspbian OS installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could probably get by with an 8GB card just fine, just use a high speed card.
 
