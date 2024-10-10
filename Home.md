@@ -6,7 +6,7 @@ _**NOTE:** Since they totally borked pre Model 5 serial/UART support on GPIO pin
 
 A "lite" OS version is preferred since this system uses its own built-in web server and web based user interface. If you want to build a system with a built-in display, I would recommend a Model 4 or greater. A Model 3B+ will work, but it will have laggy performance. You will want at least a 1024x600 screen in this case. Personally, I just used an old iPad Air stuck to the wall next to it during the prototype phase which connected to this system's web server over WiFi.
 
-You must be using a raw unaltered Raspbian OS installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could probably get by with an 8GB card just fine, just use a high speed card.
+You must be using a raw unaltered Raspbian or Debian for ARM OS installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could get by with an 8GB card just fine, just use a high speed card.
 
 While I can't guarantee compatibility with every Raspberry Pi clone out there, I can't see why it wouldn't work with a little manual setup effort. I've even tested this on an old quad core Banana Pi BPI-M2-Zero running Armbian 24.8.4 Bullseye OS and there were no problems. Well, other than a small amount of lag caused by the little clone only having 512MB of RAM.
 
