@@ -12,7 +12,7 @@ If you have a device with built-in eMMC storage (such as a Banana Pi M4/M5 Berry
 
 While I can't guarantee compatibility with every Raspberry Pi clone out there, I can't see why it wouldn't work with a little manual setup effort. I've even tested this on an old quad core Banana Pi BPI-M2-Zero running Armbian 24.8.4 Bullseye OS and there were no problems. Well, other than a small amount of lag caused by the little clone only having 512MB of RAM. I also tested it on a Banana Pi M4 Berry and an Orange Pi 3B. The Banana Pi is by far the better performing clone even though it only has 2GB of RAM, while the Orange Pi has 8GB and costs more.
 
-So, with that said, you should be using a Raspberry Pi (or clone) with no less than 1GB of RAM and at least a quad core processor. This will not work well on a Pi Zero W due to its single core processor and 512MB of RAM. This system relies on 3 undercarriage daemons that read the inputs, write to the outputs, and do the logic processing at the same time. Single core processors will have a severe negative impact on the reliability and accuracy.
+So, with that said, you should be using a Raspberry Pi (or clone) with no less than 1GB of RAM and at least a quad core processor. This will not work well on a Raspberry Pi Zero W due to its single core processor and 512MB of RAM. This system relies on 4 undercarriage daemons that read the inputs, write to the outputs, perform the logic processing, and play voice prompts locally all at the same time. Single core processors will have a severe negative impact on the reliability and accuracy.
 
 ---
 
