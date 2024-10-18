@@ -6,7 +6,7 @@ _**NOTE:** Since they totally borked pre Model 5 serial/UART support on GPIO pin
 
 A "lite" OS version is preferred since this system uses its own built-in web server and web based user interface. If you want to build a system with a built-in display, I would recommend a Model 4 or greater. A Model 3B+ will work, but it will have laggy performance. You will want at least a 1024x600 screen in this case. Personally, I just used an old iPad Air stuck to the wall next to it during the prototype phase which connected to this system's web server over WiFi.
 
-You must be using a raw unaltered Raspbian or Debian for ARM OS installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could get by with an 8GB card just fine, just use a high speed card.
+You must be using a raw unaltered Raspbian OS or Debian for ARM installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could get by with an 8GB card just fine, just use a high speed card.
 
 If you have a device with built-in eMMC storage (such as a Banana Pi M4/M5 Berry) or you have the ability to add an eMMC to it, this would be far better than running on an SD card. eMMC is by far faster than an SD card and won't wear out anywhere near as fast as an SD card. Granted, it may take up to 3 or 4 years for an SD card to wear out.
 
