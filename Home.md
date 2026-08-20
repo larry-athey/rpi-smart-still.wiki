@@ -2,6 +2,12 @@
 
 In order to utilize the code in this repository, you will first need to know how to install Raspbian OS (or Debian for ARM) on a micro SD card for a Raspberry Pi computer (or clone). _(Raspbian 11 is actually more efficient and dependable than Raspbian 12)_ If you are using a Model 3 B+, you should use a 32 bit version of Raspbian. A 64 bit version won't gain you anything here unless you have a Model 4 (or later) with more than 4GB of RAM. Nothing in the code here uses huge integers where a 64 bit OS would be warranted, a Model 4 or Model 5 would actually be complete overkill for this system. A Model 3 B+ is more than powerful enough for this.
 
+**Raspberry Pi OS 11 Bullseye (32-bit, full desktop version)**
+https://downloads.raspberrypi.org/raspios_full_armhf/images/raspios_full_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-full.img.xz
+
+**Lite version if you prefer headless operation**
+https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-lite.img.xz
+
 A "lite" OS version is preferred since this system uses its own built-in web server and web based user interface. If you want to build a system with a built-in display, I would recommend a Model 4 or greater. A Model 3B+ will work, but it will have laggy performance. You will want at least a 1024x600 screen in this case. Personally, I just used an old iPad Air stuck to the wall next to it during the prototype phase which connected to this system's web server over WiFi.
 
 You must be using a raw unaltered Raspbian OS or Debian for ARM installation beyond any pre-configuration of your network connection. SD cards are cheap, get a new one that you can dedicate for this if you still want to use your Raspberry Pi for other purposes. The code in this system isn't all that big, so you don't need a large SD card. You could get by with an 8GB card just fine, just use a high speed card.
